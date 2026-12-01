@@ -1,0 +1,11 @@
+services:
+  kisanmitra-api:
+    build: .
+    container_name: kisanmitra-ai
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models
+    environment:
+      - KISANMITRA_WHISPER_MODEL=small
+    restart: unless-stopped

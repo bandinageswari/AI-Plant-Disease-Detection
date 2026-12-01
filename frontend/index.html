@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#14532d" />
+  <title>KisanMitra AI | కిసాన్ మిత్ర AI</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo" aria-hidden="true">🌾</div>
+      <div>
+        <h1>KisanMitra AI <span class="telugu-sub">కిసాన్ మిత్ర</span></h1>
+        <p class="tagline" data-i18n="tagline">పంట తెగుళ్ల గుర్తింపు & తెలుగు వాయిస్ సలహాదారు</p>
+      </div>
+    </div>
+    <div class="header-controls">
+      <span id="networkBadge" class="status-pill online">● Online + Offline Ready</span>
+      <button id="langToggleBtn" class="btn-outline" type="button">తెలుగు / EN</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Input Section -->
+    <section class="card hero-grid">
+      <div class="upload-panel">
+        <div class="section-header">
+          <h2 data-i18n="step1Title">1. ఆకు ఫోటో తీయండి / అప్‌లోడ్ చేయండి</h2>
+          <span class="badge-soft" data-i18n="offlineCapable">ఆఫ్‌లైన్ లో కూడా పనిచేస్తుంది</span>
+        </div>
+
+        <label class="dropzone" id="dropzone" for="leafInput">
+          <input id="leafInput" type="file" accept="image/*" hidden />
+          <input id="cameraInput" type="file" accept="image/*" capture="environment" hidden />
+          <img id="previewImg" class="preview-img hidden" alt="Leaf preview" />
+          <div id="dropzonePlaceholder" class="dropzone-placeholder">
+            <div class="cam-icon">📷</div>
+            <strong data-i18n="uploadCta">ఆకు ఫోటో తీయండి లేదా ఇక్కడ వేయండి</strong>
+            <span data-i18n="uploadSub">వరి, టమాటా, మిరప, ప్రత్తి, మొక్కజొన్న, బంగాళాదుంప</span>
+          </div>
+        </label>
+
+        <div class="voice-actions" style="margin-top: 10px;">
+          <button id="uploadPhotoBtn" type="button" class="btn-outline-sm" style="flex:1; padding: 9px 12px;">
+            🖼️ <span data-i18n="uploadPhotoBtn">ఫోటో అప్‌లోడ్ (Gallery)</span>
+          </button>
+          <button id="cameraPhotoBtn" type="button" class="btn-outline-sm" style="flex:1; padding: 9px 12px;">
+            📷 <span data-i18n="cameraPhotoBtn">కెమెరా (Take Photo)</span>
+          </button>
+        </div>
+
+        <div class="sample-bar">
+          <span class="sample-label" data-i18n="trySample">డెమో నమూనా ఆకులు:</span>
+          <button type="button" class="chip-btn" data-sample="rice_blast">🌾 వరి అగ్గితెగులు</button>
+          <button type="button" class="chip-btn" data-sample="tomato_blight">🍅 టమాటా మచ్చ</button>
+          <button type="button" class="chip-btn" data-sample="chilli_powdery">🌶️ మిరప బూడిద</button>
+          <button type="button" class="chip-btn" data-sample="healthy">🌿 ఆరోగ్య ఆకు</button>
+        </div>
+      </div>
+
+      <div class="voice-panel">
+        <div class="section-header">
+          <h2 data-i18n="step2Title">2. తెలుగులో అడగండి (Voice / Text)</h2>
+          <span id="backendBadge" class="badge-soft">Checking AI...</span>
+        </div>
+
+        <div class="crop-select-row">
+          <label for="cropHintSelect" data-i18n="cropLabel">పంట ఎంచుకోండి (ఐచ్ఛికం):</label>
+          <select id="cropHintSelect">
+            <option value="">Auto Detect (స్వయంచాలకంగా)</option>
+            <option value="Rice">వరి (Rice / Paddy)</option>
+            <option value="Tomato">టమాటా (Tomato)</option>
+            <option value="Chilli">మిరప (Chilli)</option>
+            <option value="Cotton">ప్రత్తి (Cotton)</option>
+            <option value="Potato">బంగాళాదుంప (Potato)</option>
+            <option value="Maize">మొక్కజొన్న (Maize)</option>
+          </select>
+        </div>
+
+        <div class="voice-box">
+          <textarea
+            id="questionInput"
+            rows="3"
+            placeholder="ఉదా: నా వరి ఆకులపై మచ్చలు వచ్చాయి, ఏ మందు వాడాలి? సేంద్రియ చికిత్స చెప్పండి..."
+          ></textarea>
+          <div class="voice-actions">
+            <button id="micBtn" type="button" class="btn-mic">
+              🎙️ <span id="micLabel" data-i18n="micStart">తెలుగులో మాట్లాడండి</span>
+            </button>
+            <button id="analyzeBtn" type="button" class="btn-primary">
+              🔍 <span data-i18n="analyzeBtn">తెగులు పరీక్షించండి</span>
+            </button>
+          </div>
+          <p id="micStatus" class="helper-text"></p>
+        </div>
+
+        <div class="quick-questions">
+          <button type="button" class="q-pill" data-q="ఈ తెగులుకు ఏ మందు పిచికారీ చేయాలి?">💊 ఏ మందు వాడాలి?</button>
+          <button type="button" class="q-pill" data-q="సేంద్రియ పద్ధతిలో నివారణ చెప్పండి">🌿 సేంద్రియ చికిత్స?</button>
+          <button type="button" class="q-pill" data-q="మళ్లీ ఈ తెగులు రాకుండా ఎలా కాపాడుకోవాలి?">🛡️ నివారణ ఎలా?</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="resultsSection" class="results-grid hidden">
+      <!-- Left: Diagnosis & Grad-CAM -->
+      <article class="card">
+        <div class="diag-header">
+          <div>
+            <span id="severityBadge" class="severity-badge">Moderate</span>
+            <h2 id="diseaseTitleTe" class="disease-title">వరి అగ్గితెగులు</h2>
+            <p id="diseaseSubtitleEn" class="disease-sub">Rice (Paddy) — Rice Leaf Blast</p>
+          </div>
+          <div class="confidence-ring">
+            <span id="confidenceVal">92%</span>
+            <small data-i18n="confidenceLabel">నమ్మకం</small>
+          </div>
+        </div>
+
+        <div class="gradcam-card">
+          <div class="gradcam-tabs">
+            <button type="button" class="tab-btn active" data-view="overlay" data-i18n="tabOverlay">Grad-CAM ఫోకస్</button>
+            <button type="button" class="tab-btn" data-view="original" data-i18n="tabOriginal">అసలు ఆకు</button>
+            <button type="button" class="tab-btn" data-view="heatmap" data-i18n="tabHeatmap">హీట్‌మ్యాప్</button>
+          </div>
+          <div class="gradcam-stage">
+            <img id="gradcamDisplayImg" alt="Grad-CAM disease localization" />
+            <span id="affectedPctPill" class="affected-pill">Affected: 18%</span>
+          </div>
+          <p id="gradcamExplain" class="gradcam-explain"></p>
+        </div>
+
+        <div class="top3-box">
+          <h3 data-i18n="topMatches">ఇతర అవకాశాలు (Top-3):</h3>
+          <div id="top3List" class="top3-list"></div>
+        </div>
+      </article>
+
+      <!-- Right: Telugu Voice & RAG Advisory -->
+      <article class="card advisory-card">
+        <div class="section-header">
+          <h2 data-i18n="advisoryTitle">తెలుగు వ్యవసాయ సలహా (Voice Advisory)</h2>
+          <button id="speakAdvisoryBtn" type="button" class="btn-speak">
+            🔊 <span data-i18n="listenTe">వినండి (Telugu Audio)</span>
+          </button>
+        </div>
+
+        <audio id="ttsAudioPlayer" class="audio-player hidden" controls></audio>
+
+        <div id="directAnswerBox" class="answer-highlight hidden">
+          <strong data-i18n="yourQuestionAns">మీ ప్రశ్నకు సమాధానం:</strong>
+          <p id="directAnswerText"></p>
+        </div>
+
+        <div class="advisory-block">
+          <h3>📋 <span data-i18n="summaryHead">కారణం & లక్షణాలు</span></h3>
+          <p id="summaryText"></p>
+          <ul id="symptomsList"></ul>
+        </div>
+
+        <div class="advisory-columns">
+          <div class="advisory-pill-box chemical">
+            <h4>💊 <span data-i18n="chemHead">రసాయన చికిత్స (Dosage)</span></h4>
+            <ul id="chemList"></ul>
+          </div>
+          <div class="advisory-pill-box organic">
+            <h4>🌿 <span data-i18n="orgHead">సేంద్రియ చికిత్స (Organic)</span></h4>
+            <ul id="orgList"></ul>
+          </div>
+        </div>
+
+        <div class="advisory-block">
+          <h3>🛡️ <span data-i18n="prevHead">ముందస్తు నివారణ చర్యలు</span></h3>
+          <ul id="prevList"></ul>
+        </div>
+
+        <div class="sources-row" id="sourcesRow"></div>
+      </article>
+    </section>
+
+    <!-- Standalone Voice / Text RAG Chat -->
+    <section class="card rag-section">
+      <div class="section-header">
+        <h2 data-i18n="askTitle">వ్యవసాయ సందేహాలు అడగండి (Telugu Agri RAG)</h2>
+        <span class="badge-soft" data-i18n="ragNote">ఆఫ్‌లైన్ తెలుగు జ్ఞాన భాండారం</span>
+      </div>
+      <div class="rag-bar">
+        <input
+          id="ragInput"
+          type="text"
+          placeholder="ఉదా: మిరపలో బూడిద తెగులుకు ఏ మందు వాడాలి? లేదా టమాటా ఆకుముడత నివారణ..."
+        />
+        <button id="ragAskBtn" type="button" class="btn-primary" data-i18n="askBtn">సలహా పొందండి</button>
+      </div>
+      <div id="ragAnswerBox" class="rag-answer hidden">
+        <div class="rag-answer-header">
+          <strong id="ragAnswerTitle">కిసాన్ మిత్ర సలహా</strong>
+          <button id="speakRagBtn" type="button" class="btn-outline-sm">🔊 వినండి</button>
+        </div>
+        <p id="ragAnswerText"></p>
+        <small id="ragSourcesText" class="helper-text"></small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>KisanMitra AI • EfficientNet/Grad-CAM + Whisper/gTTS + Multilingual RAG • Offline PWA + TFLite Ready</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

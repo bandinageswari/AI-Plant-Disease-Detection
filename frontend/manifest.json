@@ -1,0 +1,10 @@
+{
+  "name": "KisanMitra AI - కిసాన్ మిత్ర",
+  "short_name": "KisanMitra AI",
+  "description": "Multimodal Crop Disease Detection (Grad-CAM) & Telugu Voice Advisory System (Offline-capable)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f7f2",
+  "theme_color": "#14532d",
+  "icons": []
+}

@@ -1,0 +1,14 @@
+# Optional heavy ML / Training / Offline ASR & Vector DB stack (for Colab, GPU servers, or full local ML)
+torch>=2.2.0
+torchvision>=0.17.0
+timm>=1.0.3
+openai-whisper>=20231117
+TTS>=0.22.0
+langchain>=0.2.0
+langchain-community>=0.2.0
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+tensorflow>=2.16.1
+onnx>=1.16.0
+onnx2tf>=1.22.0
+scikit-learn>=1.5.0

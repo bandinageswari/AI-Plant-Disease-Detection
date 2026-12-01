@@ -1,0 +1,123 @@
+[
+  {
+    "id": "doc_rice_blast",
+    "disease_id": "rice_leaf_blast",
+    "crop": "Rice",
+    "title_te": "వరి అగ్గితెగులు (Leaf & Neck Blast) సమగ్ర నివారణ",
+    "title_en": "Rice Blast Management Advisory",
+    "keywords": ["వరి", "అగ్గితెగులు", "rice", "paddy", "blast", "vari", "aggithegulu", "tricyclazole", "ట్రైసైక్లాజోల్", "మచ్చలు"],
+    "content_te": "వరిలో ఆకులపై కండె ఆకారంలో బూడిద మచ్చలు కనిపిస్తే అది అగ్గితెగులు. యూరియా అధికంగా వేయవద్దు. నివారణకు ట్రైసైక్లాజోల్ 75% WP @ 0.6 గ్రాములు లీటర్ నీటికి కలిపి పిచికారీ చేయాలి. సేంద్రియ పద్ధతిలో సూడోమోనాస్ ఫ్లోరోసెన్స్ @ 10 గ్రా/లీటర్ వాడాలి. పొలాన్ని పూర్తిగా ఎండగట్టకుండా తగినంత నీరు ఉంచాలి.",
+    "content_en": "Rice blast shows spindle-shaped gray lesions with brown borders. Avoid excess urea. Spray Tricyclazole 75% WP @ 0.6 g/L or Pseudomonas fluorescens @ 10 g/L.",
+    "source": "ANGRAU Rice Bulletin 2025"
+  },
+  {
+    "id": "doc_rice_brown_spot",
+    "disease_id": "rice_brown_spot",
+    "crop": "Rice",
+    "title_te": "వరి గోధుమ మచ్చ తెగులు & పోషక యాజమాన్యం",
+    "title_en": "Rice Brown Spot & Potassium Management",
+    "keywords": ["వరి", "గోధుమ", "మచ్చ", "rice", "brown spot", "mancozeb", "potash", "పొటాష్"],
+    "content_te": "వరి ఆకులపై నువ్వు గింజల లాంటి గోధుమ మచ్చలు చుట్టూ పసుపు వలయంతో కనిపిస్తే గోధుమ మచ్చ తెగులు. ఇది పొటాష్, జింక్ లోపం ఉన్న పొలాల్లో ఎక్కువగా వస్తుంది. మాంకోజెబ్ @ 2.5 గ్రా/లీటర్ లేదా ప్రాపికోనజోల్ @ 1 మి.లీ/లీటర్ చల్లాలి. ఎకరానికి 20 కిలోల పొటాష్ ఎరువు వేయడం మంచిది.",
+    "content_en": "Brown spot causes oval dark brown spots with yellow halos, often worsened by K/Zn deficiency. Apply Mancozeb 2.5 g/L or Propiconazole 1 mL/L and supplement potash.",
+    "source": "PJTSAU Paddy Protection Guide"
+  },
+  {
+    "id": "doc_tomato_early_blight",
+    "disease_id": "tomato_early_blight",
+    "crop": "Tomato",
+    "title_te": "టమాటా తొలి ఆకుమాడు తెగులు చికిత్స",
+    "title_en": "Tomato Early Blight Control",
+    "keywords": ["టమాటా", "ఆకుమాడు", "tomato", "early blight", "alternaria", "tamata", "మచ్చలు", "పసుపు"],
+    "content_te": "టమాటా కింది ఆకులపై వలయాల ఆకారపు గోధుమ మచ్చలు వస్తే తొలి ఆకుమాడు తెగులు. మొదట పాడైన కింది ఆకులను తొలగించాలి. మాంకోజెబ్ @ 2.5 గ్రా/లీటర్ లేదా క్లోరోథలోనిల్ @ 2 గ్రా/లీటర్ పిచికారీ చేయండి. సేంద్రియ పద్ధతిలో ట్రైకోడెర్మా విరిడి @ 5 గ్రా/లీటర్ చల్లండి.",
+    "content_en": "Tomato early blight shows concentric target-ring lesions on older leaves. Remove infected lower leaves and spray Mancozeb 2.5 g/L or Chlorothalonil 2 g/L.",
+    "source": "IIHR Tomato IPM Manual"
+  },
+  {
+    "id": "doc_tomato_late_blight",
+    "disease_id": "tomato_late_blight",
+    "crop": "Tomato",
+    "title_te": "టమాటా మలి ఆకుమాడు (Late Blight) అత్యవసర నివారణ",
+    "title_en": "Tomato Late Blight Emergency Control",
+    "keywords": ["టమాటా", "మలి ఆకుమాడు", "బూజు", "late blight", "tomato", "metalaxyl", "ridomil", "నల్ల మచ్చలు", "వర్షం"],
+    "content_te": "చల్లని, వర్షపు వాతావరణంలో ఆకులు నీరు కారుతున్నట్లు నల్లబడి, వెనుక తెల్ల బూజు వస్తే అది మలి ఆకుమాడు. ఇది 2-3 రోజుల్లో పంటను నాశనం చేస్తుంది. వెంటనే మెటలాక్సిల్ + మాంకోజెబ్ (రిడోమిల్ గోల్డ్) @ 2 గ్రా/లీటర్ నీటికి కలిపి పిచికారీ చేయాలి. సాయంత్రం నీరు పెట్టకండి.",
+    "content_en": "Late blight spreads rapidly in cool, wet weather with water-soaked dark lesions. Spray Metalaxyl + Mancozeb 2 g/L immediately and avoid evening overhead irrigation.",
+    "source": "ICAR Solanaceous Crop Advisory"
+  },
+  {
+    "id": "doc_tomato_leaf_curl",
+    "disease_id": "tomato_leaf_curl",
+    "crop": "Tomato",
+    "title_te": "టమాటా ఆకుముడత వైరస్ & తెల్లదోమ నియంత్రణ",
+    "title_en": "Tomato Leaf Curl Virus & Whitefly Control",
+    "keywords": ["టమాటా", "ముడత", "ఆకుముడత", "వైరస్", "తెల్లదోమ", "leaf curl", "whitefly", "tomato", "mudatha"],
+    "content_te": "టమాటా ఆకులు పైకి ముడుచుకుని పసుపు రంగులోకి మారితే అది తెల్లదోమ వల్ల వచ్చే వైరస్. వైరస్‌కు నేరుగా మందు లేదు కాబట్టి తెల్లదోమను ఆపాలి. ఎకరానికి 12 పసుపు జిగురు అట్టలు పెట్టండి. వేప నూనె 3 ml/L లేదా ఇమిడాక్లోప్రిడ్ @ 0.5 ml/L పిచికారీ చేయండి. సోకిన మొక్కలను తీసివేయండి.",
+    "content_en": "Tomato yellow leaf curl virus is spread by whiteflies. Install 12 yellow sticky traps/acre, rogue infected plants early, and spray Neem oil 3 mL/L or Imidacloprid 0.5 mL/L.",
+    "source": "AP Horticulture Advisory"
+  },
+  {
+    "id": "doc_chilli_powdery",
+    "disease_id": "chilli_powdery_mildew",
+    "crop": "Chilli",
+    "title_te": "మిరప బూడిద తెగులు నివారణ",
+    "title_en": "Chilli Powdery Mildew Management",
+    "keywords": ["మిరప", "బూడిద", "తెలుపు", "పొడి", "chilli", "mirchi", "powdery mildew", "sulphur", "hexaconazole", "boodidha"],
+    "content_te": "మిరప ఆకులపై తెల్లని బూడిద పొర కనిపిస్తే అది బూడిద తెగులు. ఆకులు రాలి కాయలు ఎండకు మాడిపోతాయి. నీటిలో కరిగే గంధకం (Wettable Sulphur) @ 3 గ్రా/లీటర్ లేదా హెక్సాకోనజోల్ @ 2 మి.లీ/లీటర్ నీటికి కలిపి చల్లని వేళలో పిచికారీ చేయండి.",
+    "content_en": "Chilli powdery mildew shows white powdery patches and causes leaf drop. Spray Wettable Sulphur 3 g/L or Hexaconazole 2 mL/L during cool hours.",
+    "source": "LAM Chilli Research Station Guntur"
+  },
+  {
+    "id": "doc_chilli_curl",
+    "disease_id": "chilli_leaf_curl",
+    "crop": "Chilli",
+    "title_te": "మిరపలో ముడత (తామరపురుగులు & నల్లి) యాజమాన్యం",
+    "title_en": "Chilli Murda Complex (Thrips & Mites)",
+    "keywords": ["మిరప", "ముడత", "తామర", "నల్లి", "chilli", "mirchi", "thrips", "mites", "curl", "mudatha"],
+    "content_te": "మిరప ఆకులు పైకి ముడుచుకుంటే తామరపురుగులు (Thrips), కిందికి ముడుచుకుంటే నల్లి (Mites). తామరపురుగులకు స్పైనోశాడ్ @ 0.3 ml/L లేదా ఫిప్రోనిల్ @ 2 ml/L వాడండి. నల్లికి స్పైరోమెసిఫెన్ @ 1 ml/L చల్లండి. నీలి, పసుపు జిగురు అట్టలు చాలా ఉపయోగపడతాయి.",
+    "content_en": "Upward chilli curl is caused by thrips (spray Spinosad 0.3 mL/L or Fipronil 2 mL/L); downward curl is caused by mites (spray Spiromesifen 1 mL/L). Use blue & yellow sticky traps.",
+    "source": "LAM Chilli Research Station Guntur"
+  },
+  {
+    "id": "doc_cotton_blight",
+    "disease_id": "cotton_bacterial_blight",
+    "crop": "Cotton",
+    "title_te": "ప్రత్తి కోణీయ ఆకుమచ్చ / నల్లకాడ తెగులు",
+    "title_en": "Cotton Bacterial Blight Control",
+    "keywords": ["ప్రత్తి", "పత్తి", "నల్లకాడ", "మచ్చ", "cotton", "bacterial blight", "patti", "copper"],
+    "content_te": "ప్రత్తి ఆకులపై కోణాకారపు నల్లని నీటి మచ్చలు కనిపిస్తే బ్యాక్టీరియా ఆకుమచ్చ తెగులు. కాపర్ ఆక్సీక్లోరైడ్ @ 3 గ్రా/లీటర్ + స్ట్రెప్టోసైక్లిన్ @ 0.1 గ్రా/లీటర్ కలిపి పిచికారీ చేయాలి.",
+    "content_en": "Cotton bacterial blight produces vein-limited angular dark spots. Spray Copper Oxychloride 3 g/L + Streptocycline 0.1 g/L.",
+    "source": "CICR Cotton Advisory"
+  },
+  {
+    "id": "doc_potato_blight",
+    "disease_id": "potato_early_blight",
+    "crop": "Potato",
+    "title_te": "బంగాళాదుంప ఆకుమాడు తెగులు నివారణ",
+    "title_en": "Potato Early Blight Management",
+    "keywords": ["బంగాళాదుంప", "ఆలూ", "potato", "early blight", "mancozeb"],
+    "content_te": "బంగాళాదుంప ఆకులపై వలయాకార గోధుమ మచ్చలు వస్తే మాంకోజెబ్ @ 2.5 గ్రా/లీటర్ లేదా అజోక్సిస్ట్రోబిన్ @ 1 మి.లీ/లీటర్ నీటికి కలిపి 10 రోజుల వ్యవధిలో చల్లండి.",
+    "content_en": "Spray Mancozeb 2.5 g/L or Azoxystrobin 1 mL/L at 10-day intervals for potato early blight.",
+    "source": "CPRI Potato Advisory"
+  },
+  {
+    "id": "doc_maize_blight",
+    "disease_id": "maize_northern_leaf_blight",
+    "crop": "Maize",
+    "title_te": "మొక్కజొన్న ఆకుమాడు తెగులు",
+    "title_en": "Maize Northern Leaf Blight Control",
+    "keywords": ["మొక్కజొన్న", "జొన్న", "maize", "corn", "blight", "mancozeb"],
+    "content_te": "మొక్కజొన్న ఆకులపై పొడవాటి సిగార్ ఆకారపు బూడిద మచ్చలు కనిపిస్తే మాంకోజెబ్ @ 2.5 గ్రా/లీటర్ లేదా ప్రాపికోనజోల్ @ 1 మి.లీ/లీటర్ పిచికారీ చేయండి.",
+    "content_en": "For long cigar-shaped gray lesions in maize, spray Mancozeb 2.5 g/L or Propiconazole 1 mL/L.",
+    "source": "IIMR Maize Guide"
+  },
+  {
+    "id": "doc_general_spray_safety",
+    "disease_id": null,
+    "crop": "All",
+    "title_te": "పిచికారీ చేసేటప్పుడు రైతులు పాటించాల్సిన జాగ్రత్తలు & సేంద్రియ చిట్కాలు",
+    "title_en": "Safe Spraying & Organic Best Practices",
+    "keywords": ["మందు", "పిచికారీ", "సేంద్రియ", "వేప", "నూనె", "ఎరువు", "నీరు", "spray", "organic", "neem", "dosage", "safety", "mandhu", "ela"],
+    "content_te": "ఎల్లప్పుడూ ఉదయం 9 గంటల లోపు లేదా సాయంత్రం 4 గంటల తర్వాత మాత్రమే మందులు పిచికారీ చేయండి. మధ్యాహ్నం ఎండలో చల్లితే ఆకులు మాడిపోతాయి. వేప నూనె 3-5 ml/L ప్రారంభ దశలో చల్లడం సురక్షితం. పిచికారీ చేసేటప్పుడు మాస్క్ మరియు గ్లౌజులు ధరించండి. ఒకే మందును వరుసగా వాడకుండా మార్చి వాడండి.",
+    "content_en": "Always spray early morning (before 9 AM) or late afternoon (after 4 PM) to avoid leaf scorch. Wear protective gloves/mask and rotate fungicide modes of action.",
+    "source": "KisanMitra Safe Farming Guide"
+  }
+]
